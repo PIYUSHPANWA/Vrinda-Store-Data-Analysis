@@ -40,6 +40,6 @@ Monthly sales trends
 
 The dashboard helps identify important sales patterns and customer trends that can support better business decisions, such as understanding high-performing products, customer segments, locations, and sales channels.
 
-👨‍💻 Author
+👨‍💻 Author **PIYUSH PANWAR** 
 
 Created as a Data Analyst portfolio project to demonstrate skills in Excel, data cleaning, data analysis, and data visualization.
